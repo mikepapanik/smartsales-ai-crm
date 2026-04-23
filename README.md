@@ -5,6 +5,23 @@ SmartSales AI CRM is a full-stack customer relationship management platform buil
 The project combines a React frontend with a Java Spring Boot backend and MySQL database persistence. It includes JWT-based authentication, role-based authorization, an admin workspace for account oversight, structured JSON error handling, backend unit testing, and externalized configuration for sensitive values. Overall, the project is designed to present a more realistic business application than a basic CRUD demo by focusing on practical workflows, security, maintainability, and a polished user experience.
 
 ---
+## Contents
+
+- [Key Highlights](#key-highlights)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Database Overview](#database-overview)
+- [Project Structure](#project-structure)
+- [User Roles](#user-roles)
+- [Main Modules](#main-modules)
+- [Screenshots](#screenshots)
+- [Setup Instructions](#setup-instructions)
+- [Environment Configuration](#environment-configuration)
+- [Testing](#testing)
+- [Future Improvements](#future-improvements)
+- [Author](#author)
+
+---
 
 ## Key Highlights
 
