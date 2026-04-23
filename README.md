@@ -185,18 +185,7 @@ Provides protected administrative functionality for user management, role contro
 
 ## Screenshots
 
-Place screenshots inside a root-level `screenshots` folder and use the filenames below:
-
-```text
-01-login-page.png
-02-register-page.png
-03-dashboard-page.png
-04-leads-page.png
-05-lead-details-page.png
-06-tasks-page.png
-07-admin-page.png
-08-ai-summary.png
-```
+Below are selected screenshots from the application interface.
 
 ### Login Page
 ![Login Page](./screenshots/01-login-page.png)
