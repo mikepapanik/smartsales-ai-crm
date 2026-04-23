@@ -1,0 +1,27 @@
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Backend build
+smartsales-backend/target/
+
+# Frontend dependencies and build
+smartsales-frontend/node_modules/
+smartsales-frontend/dist/
+
+# Environment / secrets
+external.properties
+.env
+.env.*
+application-local.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
